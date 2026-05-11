@@ -1,0 +1,25 @@
+.card { display: flex; flex-direction: column; gap: 14px; }
+
+.list { display: flex; flex-direction: column; }
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  gap: 12px;
+}
+.divided { border-bottom: 1px solid var(--border-1); }
+
+.nameCol { display: flex; flex-direction: column; gap: 2px; }
+.name { font-size: var(--fs-body-sm); font-weight: var(--fw-bold); color: var(--snh-navy); }
+.sub  { font-size: var(--fs-caption); color: var(--fg-3); }
+
+.right { display: flex; align-items: center; gap: 8px; }
+
+.util {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 13px;
+  color: var(--fg-1);
+}

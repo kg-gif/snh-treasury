@@ -1,0 +1,14 @@
+.eyebrow {
+  display: block;
+  font-size: var(--fs-eyebrow);
+  line-height: var(--lh-eyebrow);
+  letter-spacing: var(--tr-eyebrow);
+  text-transform: uppercase;
+  font-weight: var(--fw-bold);
+  font-family: var(--font-body);
+}
+.gold    { color: var(--snh-gold); }
+.slate   { color: var(--fg-3); }
+.warning { color: var(--snh-warning); }
+.danger  { color: var(--snh-danger); }
+.navy    { color: var(--snh-navy); }

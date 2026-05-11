@@ -1,0 +1,33 @@
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.label {
+  font-size: var(--fs-caption);
+  color: var(--fg-2);
+  letter-spacing: var(--tr-caption);
+}
+.value {
+  font-size: var(--fs-h4);
+  font-weight: var(--fw-bold);
+  color: var(--snh-navy);
+  font-variant-numeric: tabular-nums;
+}
+.value.large {
+  font-size: 48px;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+.value.mono {
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono);
+  font-weight: var(--fw-regular);
+}
+.value.display {
+  font-family: var(--font-display);
+}
+.sub {
+  font-size: var(--fs-caption);
+  color: var(--fg-3);
+}

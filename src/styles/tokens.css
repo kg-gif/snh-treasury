@@ -1,0 +1,171 @@
+/* =========================================================================
+   Sum No How — Design Tokens
+   ========================================================================= */
+
+/* KaTeX_Main — serif display / headings */
+@font-face { font-family: 'KaTeX_Main'; font-style: normal; font-weight: 400;
+  src: url('/fonts/KaTeX_Main-Regular.woff2') format('woff2'),
+       url('/fonts/KaTeX_Main-Regular.woff') format('woff'); }
+@font-face { font-family: 'KaTeX_Main'; font-style: normal; font-weight: 700;
+  src: url('/fonts/KaTeX_Main-Bold.woff2') format('woff2'),
+       url('/fonts/KaTeX_Main-Bold.woff') format('woff'); }
+@font-face { font-family: 'KaTeX_Main'; font-style: italic; font-weight: 400;
+  src: url('/fonts/KaTeX_Main-Italic.woff2') format('woff2'),
+       url('/fonts/KaTeX_Main-Italic.woff') format('woff'); }
+@font-face { font-family: 'KaTeX_Main'; font-style: italic; font-weight: 700;
+  src: url('/fonts/KaTeX_Main-BoldItalic.woff2') format('woff2'),
+       url('/fonts/KaTeX_Main-BoldItalic.woff') format('woff'); }
+
+/* KaTeX_SansSerif — UI sans */
+@font-face { font-family: 'KaTeX_SansSerif'; font-style: normal; font-weight: 400;
+  src: url('/fonts/KaTeX_SansSerif-Regular.woff2') format('woff2'),
+       url('/fonts/KaTeX_SansSerif-Regular.woff') format('woff'); }
+@font-face { font-family: 'KaTeX_SansSerif'; font-style: normal; font-weight: 700;
+  src: url('/fonts/KaTeX_SansSerif-Bold.woff2') format('woff2'),
+       url('/fonts/KaTeX_SansSerif-Bold.woff') format('woff'); }
+@font-face { font-family: 'KaTeX_SansSerif'; font-style: italic; font-weight: 400;
+  src: url('/fonts/KaTeX_SansSerif-Italic.woff2') format('woff2'),
+       url('/fonts/KaTeX_SansSerif-Italic.woff') format('woff'); }
+
+/* KaTeX_Typewriter — monospace / rates */
+@font-face { font-family: 'KaTeX_Typewriter'; font-style: normal; font-weight: 400;
+  src: url('/fonts/KaTeX_Typewriter-Regular.woff2') format('woff2'),
+       url('/fonts/KaTeX_Typewriter-Regular.woff') format('woff'); }
+
+/* KaTeX_Math — italic math face */
+@font-face { font-family: 'KaTeX_Math'; font-style: italic; font-weight: 400;
+  src: url('/fonts/KaTeX_Math-Italic.woff2') format('woff2'),
+       url('/fonts/KaTeX_Math-Italic.woff') format('woff'); }
+
+:root {
+  /* Colors */
+  --snh-navy:         #1A2744;
+  --snh-navy-light:   #243560;
+  --snh-gold:         #C9A86C;
+  --snh-gold-muted:   rgba(201, 168, 108, 0.15);
+  --snh-slate:        #8DA4C4;
+  --snh-page:         #F0F2F7;
+  --snh-card:         #FFFFFF;
+  --snh-danger:       #EF4444;
+  --snh-warning:      #F59E0B;
+  --snh-success:      #10B981;
+
+  /* Ink scale */
+  --snh-ink:          #0E1A33;
+  --snh-ink-3:        #4A5A7A;
+  --snh-ink-4:        #8DA4C4;
+  --snh-ink-5:        #C2CCDC;
+  --snh-ink-6:        #E2E7EF;
+  --snh-ink-7:        #F0F2F7;
+
+  /* Semantic fg/bg */
+  --fg-1:             var(--snh-ink);
+  --fg-2:             var(--snh-ink-3);
+  --fg-3:             var(--snh-ink-4);
+  --fg-on-navy:       #FFFFFF;
+  --fg-accent:        var(--snh-gold);
+  --bg-page:          var(--snh-page);
+  --bg-surface:       var(--snh-card);
+  --bg-sunken:        #E7EBF2;
+  --bg-navy:          var(--snh-navy);
+  --bg-navy-hover:    var(--snh-navy-light);
+  --border-1:         var(--snh-ink-6);
+  --border-2:         var(--snh-ink-5);
+  --border-focus:     var(--snh-gold);
+
+  /* Fonts */
+  --font-display:     'KaTeX_Main', Georgia, 'Times New Roman', serif;
+  --font-body:        'KaTeX_SansSerif', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-mono:        'KaTeX_Typewriter', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  --font-math:        'KaTeX_Math', 'KaTeX_Main', Georgia, serif;
+
+  /* Type scale */
+  --fs-display-1: 56px; --lh-display-1: 1.05; --tr-display-1: -0.02em;
+  --fs-display-2: 40px; --lh-display-2: 1.10; --tr-display-2: -0.015em;
+  --fs-h1:        32px; --lh-h1: 1.15;        --tr-h1: -0.01em;
+  --fs-h2:        24px; --lh-h2: 1.20;        --tr-h2: -0.005em;
+  --fs-h3:        20px; --lh-h3: 1.25;        --tr-h3: 0;
+  --fs-h4:        17px; --lh-h4: 1.30;        --tr-h4: 0;
+  --fs-body:      15px; --lh-body: 1.55;      --tr-body: 0;
+  --fs-body-sm:   13px; --lh-body-sm: 1.50;   --tr-body-sm: 0;
+  --fs-caption:   12px; --lh-caption: 1.40;   --tr-caption: 0.01em;
+  --fs-eyebrow:   11px; --lh-eyebrow: 1.20;   --tr-eyebrow: 0.14em;
+  --fs-mono:      13px; --lh-mono: 1.45;
+
+  /* Weights (KaTeX: 400 + 700 only) */
+  --fw-regular: 400;
+  --fw-bold:    700;
+
+  /* Spacing (4px base) */
+  --space-1: 4px;  --space-2: 8px;  --space-3: 12px;  --space-4: 16px;
+  --space-5: 20px; --space-6: 24px; --space-7: 32px;  --space-8: 40px;
+  --space-9: 56px; --space-10: 72px; --space-11: 96px;
+
+  /* Radii */
+  --radius-1: 2px; --radius-2: 4px; --radius-3: 6px;
+  --radius-4: 8px; --radius-pill: 999px;
+
+  /* Shadows (navy-tinted) */
+  --shadow-1: 0 1px 2px rgba(26,39,68,0.06), 0 1px 1px rgba(26,39,68,0.04);
+  --shadow-2: 0 2px 6px rgba(26,39,68,0.08), 0 1px 2px rgba(26,39,68,0.05);
+  --shadow-3: 0 8px 24px rgba(26,39,68,0.10), 0 2px 6px rgba(26,39,68,0.06);
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --dur-fast:  120ms;
+  --dur-base:  180ms;
+  --dur-slow:  260ms;
+
+  /* Layout */
+  --sidebar-w: 240px;
+  --topbar-h:  60px;
+
+  /* Density (default: regular) */
+  --tc-card-pad:     24px;
+  --tc-section-gap:  20px;
+  --tc-content-pad:  32px;
+  --tc-h1-size:      32px;
+}
+
+/* Density overrides */
+.density-compact {
+  --tc-card-pad:    16px;
+  --tc-section-gap: 14px;
+  --tc-content-pad: 24px;
+  --tc-h1-size:     28px;
+}
+.density-generous {
+  --tc-card-pad:    32px;
+  --tc-section-gap: 28px;
+  --tc-content-pad: 48px;
+  --tc-h1-size:     40px;
+}
+
+/* Vault mode — dark navy */
+.mode-vault {
+  --bg-page:    #0A1428;
+  --bg-surface: #1A2744;
+  --bg-sunken:  #0F1D38;
+  --fg-1:       #F5EFE0;
+  --fg-2:       #C9B88A;
+  --fg-3:       #8DA4C4;
+  --border-1:   rgba(201,168,108,0.18);
+  --border-2:   rgba(201,168,108,0.30);
+}
+.mode-vault .snh-sidebar {
+  background: #080F1E;
+  border-right-color: rgba(201,168,108,0.15);
+}
+.mode-vault .snh-topbar {
+  background: #0F1D38;
+  border-bottom-color: rgba(201,168,108,0.15);
+}
+
+/* Atelier mode — ivory */
+.mode-atelier {
+  --bg-page:    #F7F1E1;
+  --bg-surface: #FBF6E8;
+  --bg-sunken:  #EDE8D8;
+  --border-1:   #E8DEC2;
+  --border-2:   #D4C89A;
+}

@@ -1,0 +1,35 @@
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 22px;
+  padding: 0 10px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: var(--fw-bold);
+  font-family: var(--font-body);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* Tones */
+.slate   { background: var(--bg-sunken); color: var(--fg-2); }
+.gold    { background: var(--snh-gold-muted); color: #8B6820; }
+.navy    { background: var(--snh-navy); color: var(--fg-on-navy); }
+.success { background: rgba(16,185,129,0.12); color: #0A7A56; }
+.warning { background: rgba(245,158,11,0.12); color: #9A6A00; }
+.danger  { background: rgba(239,68,68,0.12); color: #C41C1C; }
+
+.dot-slate   { background: var(--snh-slate); }
+.dot-gold    { background: var(--snh-gold); }
+.dot-navy    { background: var(--snh-navy-light); }
+.dot-success { background: var(--snh-success); }
+.dot-warning { background: var(--snh-warning); }
+.dot-danger  { background: var(--snh-danger); }

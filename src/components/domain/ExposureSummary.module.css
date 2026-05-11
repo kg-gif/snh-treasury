@@ -1,0 +1,68 @@
+.card { display: flex; flex-direction: column; gap: 10px; }
+
+.headline {
+  font-family: var(--font-display);
+  font-size: var(--tc-h1-size, 32px);
+  font-weight: var(--fw-bold);
+  color: var(--snh-navy);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+.heroRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 4px;
+}
+
+.heroFigure { display: flex; align-items: baseline; gap: 6px; }
+
+.heroNum {
+  font-family: var(--font-display);
+  font-size: 48px;
+  font-weight: var(--fw-bold);
+  line-height: 1.0;
+  letter-spacing: -0.02em;
+  color: var(--snh-navy);
+  font-variant-numeric: tabular-nums;
+}
+
+.meta {
+  font-size: var(--fs-caption);
+  color: var(--fg-3);
+  letter-spacing: var(--tr-caption);
+  margin: 0;
+}
+
+.varRow {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.varLabel {
+  font-size: var(--fs-caption);
+  color: var(--fg-2);
+}
+
+.varVal {
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono);
+  color: var(--snh-warning);
+  font-variant-numeric: tabular-nums;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid var(--border-1);
+  margin: 4px 0;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+}

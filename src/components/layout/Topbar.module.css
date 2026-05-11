@@ -1,0 +1,107 @@
+.topbar {
+  height: var(--topbar-h);
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--tc-content-pad, 32px) 0 20px;
+  gap: 16px;
+  position: sticky;
+  top: 0;
+  z-index: 90;
+}
+
+.left { display: flex; align-items: center; }
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.crumbGroup {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.crumb {
+  font-size: 13px;
+  color: var(--fg-3);
+  font-family: var(--font-body);
+}
+.crumbActive {
+  color: var(--fg-1);
+  font-weight: var(--fw-bold);
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg-sunken);
+  border: 1px solid var(--border-1);
+  border-radius: var(--radius-3);
+  padding: 0 12px;
+  height: 34px;
+  width: 240px;
+}
+.searchInput {
+  border: none;
+  background: transparent;
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: var(--fg-1);
+  outline: none;
+  width: 100%;
+}
+.searchInput::placeholder { color: var(--fg-3); }
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.select {
+  height: 28px;
+  padding: 0 8px;
+  border: 1px solid var(--border-1);
+  border-radius: var(--radius-2);
+  background: var(--bg-surface);
+  font-family: var(--font-body);
+  font-size: 12px;
+  color: var(--fg-2);
+  cursor: pointer;
+  outline: none;
+}
+.select:hover { border-color: var(--border-2); }
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.date {
+  font-size: 12px;
+  color: var(--fg-3);
+  font-family: var(--font-mono);
+}
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--snh-navy);
+  color: var(--fg-on-navy);
+  font-size: 12px;
+  font-weight: var(--fw-bold);
+  font-family: var(--font-body);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}

@@ -1,0 +1,27 @@
+.card {
+  border-color: #F1D58F;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.iconRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.headline {
+  font-family: var(--font-body);
+  font-size: var(--fs-h4);
+  font-weight: var(--fw-bold);
+  color: var(--snh-navy);
+  margin: 0;
+}
+
+.body {
+  font-size: var(--fs-body-sm);
+  color: var(--fg-2);
+  line-height: var(--lh-body);
+  margin: 0;
+}
