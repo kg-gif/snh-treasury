@@ -16,7 +16,7 @@ export default function Sidebar({ activeScreen, onNavigate }) {
       <div className={styles.logoArea}>
         <SvgMonogram />
         <div className={styles.wordmark}>
-          <span className={styles.wordmarkText}>SUMNOHOW</span>
+          <span className={styles.wordmarkText}>+&nbsp;&nbsp;−&nbsp;&nbsp;=</span>
           <span className={styles.tagline}>Protecting margins.</span>
         </div>
       </div>

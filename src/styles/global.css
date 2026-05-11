@@ -44,6 +44,13 @@ hr { border: 0; border-top: 1px solid var(--border-1); margin: var(--space-6) 0;
 
 ::selection { background: var(--snh-gold-muted); color: var(--snh-navy); }
 
+/* Vault / dark mode — prevent navy text on dark backgrounds */
+.mode-vault h1, .mode-vault h2, .mode-vault h3, .mode-vault h4,
+.mode-atelier h1, .mode-atelier h2, .mode-atelier h3, .mode-atelier h4 {
+  color: var(--fg-1);
+}
+.mode-vault a { color: var(--fg-2); }
+
 /* Scrollbar */
 ::-webkit-scrollbar { width: 6px; height: 6px; }
 ::-webkit-scrollbar-track { background: transparent; }

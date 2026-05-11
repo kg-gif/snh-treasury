@@ -7,7 +7,7 @@
 .chartTitle {
   font-size: var(--fs-h3);
   font-weight: var(--fw-bold);
-  color: var(--snh-navy);
+  color: var(--fg-1);
   margin: 0;
 }
 
@@ -31,7 +31,7 @@
   font-family: var(--font-mono);
   font-size: 12px;
   font-weight: 700;
-  color: var(--snh-navy);
+  color: var(--fg-1);
 }
 
 .tileCover {
@@ -67,7 +67,7 @@
   font-family: var(--font-mono);
   font-size: 12px;
   font-weight: 700;
-  color: var(--snh-navy);
+  color: var(--fg-1);
 }
 
 .sparkVal {

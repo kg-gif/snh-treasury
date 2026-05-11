@@ -11,7 +11,7 @@
 .value {
   font-size: var(--fs-h4);
   font-weight: var(--fw-bold);
-  color: var(--snh-navy);
+  color: var(--fg-1);
   font-variant-numeric: tabular-nums;
 }
 .value.large {

@@ -9,7 +9,7 @@
   font-size: var(--fs-h3);
   font-weight: var(--fw-bold);
   margin: 4px 0 0;
-  color: var(--snh-navy);
+  color: var(--fg-1);
 }
 
 .table {
@@ -46,12 +46,12 @@
 
 .row { cursor: pointer; transition: background var(--dur-fast) var(--ease-standard); }
 .row:hover { background: var(--bg-sunken); }
-.row.selected { background: #F5F7FA; }
+.row.selected { background: var(--bg-sunken); }
 
 .pair {
   font-weight: var(--fw-bold);
   font-family: var(--font-mono);
-  color: var(--snh-navy);
+  color: var(--fg-1);
 }
 
 .mono {
