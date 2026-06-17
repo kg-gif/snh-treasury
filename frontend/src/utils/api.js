@@ -9,7 +9,7 @@
 // call site matches the actual backend route first.
 // ============================================================
 
-const BASE = import.meta.env.VITE_API_URL || 'https://birk-fx-api.onrender.com'
+const BASE = import.meta.env.VITE_API_URL || 'https://api.sumnohow.com'
 export { BASE as API_BASE }
 
 // Derive WebSocket base from HTTP base: https → wss, http → ws
@@ -94,4 +94,10 @@ export const API = {
   uploadExposures:    `${BASE}/api/exposure-data/upload`,
   template:           (fmt) => `${BASE}/api/exposure-data/template/${fmt}`,
   companyExposures:   (cid) => `${BASE}/api/exposure-data/exposures/${cid}`,
+
+  // Risk engine — Monte Carlo
+  // horizon_days: forward simulation horizon (default 90)
+  // history_days: historical rate lookback (default 90; returns [] if pair not seeded)
+  monteCarlo: (expId, horizon = 90, history = 90) =>
+    `${BASE}/api/monte-carlo/simulate/exposure/${expId}?horizon_days=${horizon}&history_days=${history}`,
 }
